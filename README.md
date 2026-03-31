@@ -23,3 +23,4 @@ Tools Used:
 
 Output:
 Generated multiple visualizations including sales trends, category-wise profit, and sales vs profit analysis.
+
